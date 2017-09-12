@@ -1,1 +1,1 @@
-This is a custom test sidebar for testing the tests that need testing
+Have a great day
